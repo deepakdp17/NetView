@@ -34,3 +34,6 @@ frontend/.angular/
 
 # Kubernetes secrets (never commit)
 infrastructure/k8s/secrets/
+
+# Postgres data
+pgdata/
